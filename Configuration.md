@@ -1,5 +1,5 @@
-Configuration of the QAMyData tool is done by editing a configuration file
-with a `.toml` extention and then telling the qamd tool where the config
+Configuration of the QAMyData tool is done by editing a configuration (config)
+file with a `.toml` extension and then telling the QAMD tool where the config
 file is with the `--config` option.
 
 ## Checks

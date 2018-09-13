@@ -6,7 +6,7 @@ of the most common problems in survey and other numeric data and creates a
 assurance that data is of a high quality.
 
 From here you can read the [[Installation Guide|Installation]], learn about
-the innerworkings of [[Configuration]] or read our [[Contribution Guidelines]].
+the inner-workings of [[Configuration]] or read our [[Contribution Guidelines]].
 
 If you have a question, an idea or want to contribute - open an issue to get
 the discussion started.

@@ -10,6 +10,5 @@ the inner-workings of [[Configuration]] or understand the
 [[Outputs|Output Specification]] QAMD produces, either way - the Wiki will
 have you covered.
 
-
 If you have a question, an idea or want to contribute - Open an issue to get
 the discussion started. 

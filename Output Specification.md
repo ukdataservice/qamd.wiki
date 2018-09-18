@@ -15,7 +15,7 @@ to generate HTML from a Stata file and save it to a file called out.html:
 qamd path/to/file.dta --output-format html --output out.html
 ```
 
-The resulting HTML webpage is best viewed in Firefox, Chrome or Safari
+The resulting HTML web page is best viewed in Firefox, Chrome or Safari
 browsers. Internet Explorer & Edge sometimes just don't seem to make the
 cut sometimes.
 
@@ -34,6 +34,43 @@ output format with the `--output-format` switch.
 
 ```json
 {
-    "jsonSpec": "TODO"
+    "metadata": {
+        "file_name": "mtcars.dta",
+        "raw_case_count": 32,
+        "case_count": 0,
+        "variable_count": 12,
+        "creation_time": 1519986540,
+        "modified_time": 1519986540,
+        "file_label": "",
+        "file_format_version": 118,
+        "file_encoding": null,
+        "compression": "None"
+    },
+    "summary": {
+        "missing_variable_labels": {
+            "pass": 0,
+            "fail": 12,
+            "desc": "Variables should have a label.",
+            "locator": [
+                {
+                    "variable_name": "carb",
+                    "variable_index": 11,
+                    "value_index": -1
+                },
+                {
+                    "variable_name": "hp",
+                    "variable_index": 4,
+                    "value_index": -1
+                },
+                ...
+            ]
+        },
+        "variable_odd_characters": {
+            "pass": 12,
+            "fail": 0,
+            "desc": "Variable names and lables cannot contain certain 'odd' characters. [\"!\", \"#\", \"  \", \"@\", \"ë\", \"ç\", \"ô\", \"ü\"]",
+            "locator": null
+        }
+    }
 }
 ```

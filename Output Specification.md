@@ -16,7 +16,7 @@ qamd path/to/file.dta --output-format html --output out.html
 ```
 
 The resulting HTML web page is best viewed in Firefox, Chrome or Safari
-browsers. Internet Explorer & Edge sometimes just don't seem to make the
+browsers. Internet Explorer & Edge just don't seem to make the
 cut sometimes.
 
 The results are display in a tabular format, each row represents a check.

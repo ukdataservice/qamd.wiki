@@ -21,7 +21,7 @@ cut sometimes.
 
 The results are display in a tabular format, each row represents a check.
 Green highlighting representing checks that passed fully and red denoting
-checks that failed. If you included the `--included-locators` switch, clicking
+checks that failed. If you included the `--include-locators` switch, clicking
 on a failed check will show you the variable (name & index), the and if
 applicable the row (index only) where it failed.
 

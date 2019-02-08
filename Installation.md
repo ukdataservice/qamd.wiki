@@ -96,7 +96,8 @@ sudo apt-get update && sudo apt-get upgrade
 ```
 
 And follow up with the command below to run the setup script or follow the
-[manuall installation](#Manual Install) instructions.
+[Manual Install](#manual-install) instructions.
+
 
 ```
 curl https://raw.githubusercontent.com/Raymanns/qamd/master/setup.sh -sSf | sh

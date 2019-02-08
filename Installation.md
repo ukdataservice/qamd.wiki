@@ -1,4 +1,26 @@
 
+## Windows
+
+Windows installations require the [linux subsystem for windows].
+`qamd` currently requires Ubuntu 16.04 or 18.04, but we can circumvent
+this by running inside of the linux subsystem for windows. Start it
+and you will be prompted to create a new user (this is separate from your
+windows user account).
+
+After this you will be presented with a bash prompt. Run the following:
+
+```
+sudo apt-get update && sudo apt-get upgrade
+```
+
+And follow up with the command below to run the setup script or follow the
+[manual installation](#manual-install) instructions.
+
+
+```
+curl https://raw.githubusercontent.com/Raymanns/qamd/master/setup.sh -sSf | sh
+```
+
 ## Linux
 
 ### Automated Install
@@ -27,7 +49,7 @@ the faint hearted or uninitiated.
 The following things are required to build the software from source:
 
 - [Git], to clone the repository
-- [Rust], toolchain including the rust compiler (`rustc`) & the `cargo` build system
+- [Rust], tool chain including the rust compiler (`rustc`) & the `cargo` build system
 - [ReadStat], master branch, installed from source & `LD_LIBRARY_PATH` set correctly!
 
 #### Packages
@@ -48,7 +70,7 @@ curl build-essential gcc autoconf libtool llvm-3.9-dev libclang-3.9-dev clang-3.
 #### ReadStat
 
 Install ReadStat. This is done by cloning the repository from github,
-and then a standard automake installation. This requires sudo/root
+and then a standard `automake` installation. This requires sudo/root
 permission to install.
 
 ```
@@ -79,28 +101,6 @@ cd ./qamd
 cargo build --release
 
 echo 'export PATH="$PATH:$HOME/.src/target/release"' | cat >> ~/.profile
-```
-
-## Windows
-
-Windows installations require the [linux subsystem for windows].
-`qamd` currently requires Ubunut 16.04 or 18.04, but we can circumvent
-this by running inside of the linux subsystem for windows. Start it
-and you will be prompted to create a new user (this is seperate from your
-windows user account).
-
-After this you will be presented with a bash prompt. Run the following:
-
-```
-sudo apt-get update && sudo apt-get upgrade
-```
-
-And follow up with the command below to run the setup script or follow the
-[Manual Install](#manual-install) instructions.
-
-
-```
-curl https://raw.githubusercontent.com/Raymanns/qamd/master/setup.sh -sSf | sh
 ```
 
 [Git]: https://git-scm.com/
